@@ -1,0 +1,12 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"android": "2.2091",
+		"win": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "user.my-autodeco",
+	"name": "My AutoDeco",
+	"developer": "User",
+	"description": "Простой мод для автоматического декорирования выделенных блоков."
+}
